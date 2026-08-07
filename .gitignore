@@ -1,0 +1,34 @@
+# 音声・映像データは絶対にコミットしない（著作物のため）
+data/
+clips/
+uploads/
+sample/
+samples/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.webm
+
+# 埋め込み・プロトタイプ
+registry/prototypes/
+*.npy
+*.npz
+
+# 実験結果
+reports/
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
